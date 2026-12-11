@@ -1470,10 +1470,47 @@
             "count": 1
           }
         ],
-        "range": "melee-1"
+        "range": "melee-1",
+        "keywordIds": [
+          "deflagration",
+          "souffle"
+        ]
       }
     ],
-    "addedModels": 0
+    "addedModels": 0,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [
+        {
+          "keywordId": "deflagration"
+        },
+        {
+          "keywordId": "souffle"
+        }
+      ],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "passive",
+      "keywordsReviewed": true,
+      "visualPath": "/SWL/cards/cr-24-flame-rifle.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "visualHash": "ae7f844a89b1a7c0d8116278595b3cfea715386cb9e709c76fbd4c734df41e97"
+    }
   },
   "e 11d grenade launcher config": {
     "weapons": [
@@ -7453,7 +7490,34 @@
   },
   "stormtrooper": {
     "weapons": [],
-    "addedModels": 1
+    "addedModels": 1,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "passive",
+      "keywordsReviewed": true,
+      "noKeywordsConfirmed": true,
+      "visualPath": "/SWL/cards/stormtrooper.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "visualHash": "9675979f7e4711990d7b2c6a98c94da7f6ef3b10b9949ee0a75fdc7e93f53dae"
+    }
   },
   "shoretrooper": {
     "weapons": [],
@@ -10504,6 +10568,236 @@
       "visualPath": "/SWL/cards/vibro-axe-fr-community.jpg",
       "verifiedAt": "2026-10-23T22:31:04.987Z",
       "visualHash": "533b408ea02199a5371937645d5b3d98dd3b130e90a3d6cc28a3412e91fe9536"
+    }
+  },
+  "force reflexes": {
+    "weapons": [],
+    "addedModels": 0,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "exhaust",
+      "keywordsReviewed": true,
+      "noKeywordsConfirmed": true,
+      "visualPath": "/SWL/cards/force-reflexes.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "visualHash": "fedb9a0f554a3dbe7b15630b7c4630959cf068a3e66832530770f58703e5d3ce"
+    }
+  },
+  "duck and cover": {
+    "weapons": [],
+    "addedModels": 0,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "passive",
+      "keywordsReviewed": true,
+      "noKeywordsConfirmed": true,
+      "visualPath": "/SWL/cards/evasive-cover.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "visualHash": "510ca01370ebf0bb4c83e4649a5497ec80b408d8f25df152d2ba03daff4cf3e5"
+    }
+  },
+  "deadeye": {
+    "weapons": [],
+    "addedModels": 0,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [
+        {
+          "keywordId": "cible-x",
+          "value": 1
+        },
+        {
+          "keywordId": "tireur-delite-x",
+          "value": 1
+        }
+      ],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "passive",
+      "keywordsReviewed": true,
+      "visualPath": "/SWL/cards/deadeye-fr-community.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "visualHash": "acc832974bb1f6f7e9c837b326981bc1665a69e762ad5bae567c10f5afb71e21"
+    }
+  },
+  "vibrosword": {
+    "weapons": [
+      {
+        "index": 0,
+        "name": "Vibro-épée",
+        "dice": [
+          {
+            "color": "rouge",
+            "count": 1
+          },
+          {
+            "color": "noir",
+            "count": 2
+          },
+          {
+            "color": "blanc",
+            "count": 3
+          }
+        ],
+        "range": "melee",
+        "keywordIds": [
+          "perforant-x"
+        ],
+        "keywordValues": {
+          "perforant-x": 1
+        }
+      }
+    ],
+    "addedModels": 0,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [
+        {
+          "keywordId": "charge"
+        },
+        {
+          "keywordId": "duelliste"
+        },
+        {
+          "keywordId": "perforant-x",
+          "value": 1
+        }
+      ],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "passive",
+      "keywordsReviewed": true,
+      "visualPath": "/SWL/cards/vibrosword-fr-community.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "visualHash": "5f1bc23907e620d79750c186806ff6dfc2267a9c960eae750d2e79dc0f02f0cd"
+    }
+  },
+  "full beskar armor": {
+    "weapons": [],
+    "addedModels": 0,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "passive",
+      "keywordsReviewed": true,
+      "noKeywordsConfirmed": true,
+      "visualPath": "/SWL/cards/full-beskar-armor-fr-community.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "visualHash": "708933f3aa40ca1122aeac7be3d92689fe5d6279bb6b276a31e650a68863cfcf"
+    }
+  },
+  "go for broke": {
+    "weapons": [],
+    "addedModels": 0,
+    "addedModelWounds": 1,
+    "fullCardCertification": {
+      "schemaVersion": 2,
+      "cardType": "upgrade",
+      "rank": "",
+      "unitType": "",
+      "speed": "",
+      "speedFromHq": false,
+      "attackSurge": "none",
+      "defenseSurge": "none",
+      "keywords": [],
+      "checks": [
+        "identity",
+        "visual",
+        "stats",
+        "weapons",
+        "conversions",
+        "keywords"
+      ],
+      "rulesVersion": "AMG 2026-06-17",
+      "cardUse": "passive",
+      "keywordsReviewed": true,
+      "noKeywordsConfirmed": true,
+      "visualPath": "/SWL/cards/go-for-broke-fr-community.jpg",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "visualHash": "e26abf3d1bb5695319cd5ee822651ad143c4e88c12bde76921b4c1b386997012"
     }
   }
 }

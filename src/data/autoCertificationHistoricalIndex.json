@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Certifications historiques valides au moment de l’indexation : empreintes SHA-256 des données moteur, du visuel français et des définitions de mots-clés, et identités Tabletop Admiral rattachées sans ambiguïté. Toute différence rend la certification obsolète dans la Certification automatique β.",
-    "indexedOn": "2026-11-24",
+    "indexedOn": "2026-12-11",
     "uncertainIdentities": [
       "a a5 speeder truck (unit:772, unit:4919)",
       "agent kallus (unit:81, unit:29931)",
@@ -14,7 +14,6 @@
       "din djarin (unit:6179, unit:34881)",
       "dlt 19 stormtrooper (upgrade:7, upgrade:23968)",
       "imperial march (upgrade:19828, upgrade:19896)",
-      "jetpack rockets (upgrade:176, upgrade:22605)",
       "jyn erso (unit:27, unit:29928)",
       "k 2so (unit:68, unit:29932)",
       "kraken (upgrade:20803, upgrade:20841)",
@@ -201,7 +200,7 @@
           "Arsenal",
           "Fixed: Front/Sides/Rear",
           "Impact X",
-          "Weak Point [X]: Rear"
+          "Weak Point X: Front/Rear/Sides"
         ]
       }
     },
@@ -452,12 +451,12 @@
       "tta": {
         "unit:25": [
           "Enrage",
-          "Expert Climber",
           "Guardian",
           "Impact X",
           "Lethal X",
           "Pierce X",
-          "Teamwork: Han Solo"
+          "Scale",
+          "Teamwork: Unit Name"
         ]
       }
     },
@@ -503,6 +502,22 @@
       "verifiedAt": "2026-09-15T08:43:15.248Z",
       "tta": {
         "upgrade:20282": []
+      }
+    },
+    "cr 24 flame rifle": {
+      "cardType": "upgrade",
+      "frenchName": "Fusil Lance-flammes CR-24",
+      "frenchVisual": "cards/cr-24-flame-rifle.jpg",
+      "frenchVisualSha256": "ae7f844a89b1a7c0d8116278595b3cfea715386cb9e709c76fbd4c734df41e97",
+      "dataSha256": "3e0942e29937711ab5feec685593d6bf2641f45d9062fcf9c1214d8a11c23e70",
+      "definitionsSha256": "23f0820f0626ffdeb0bb1e20e576e13536011589e75ea7d43e34e64bbe96b31a",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "tta": {
+        "upgrade:115": [
+          "Blast",
+          "Spray"
+        ]
       }
     },
     "crosshair": {
@@ -552,6 +567,22 @@
           "Master of the Force",
           "Pierce X",
           "Relentless"
+        ]
+      }
+    },
+    "deadeye": {
+      "cardType": "upgrade",
+      "frenchName": "•Œil de Lynx",
+      "frenchVisual": "cards/deadeye-fr-community.jpg",
+      "frenchVisualSha256": "acc832974bb1f6f7e9c837b326981bc1665a69e762ad5bae567c10f5afb71e21",
+      "dataSha256": "0d3a407a8985c02eecddfed28a33e865e2d70fe40bff9015ffb65c6729d4b16f",
+      "definitionsSha256": "2c5e65d80fb106d8943aa79de3ebae891c73c82c56116975532b36dc421d8a6d",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "tta": {
+        "upgrade:22660": [
+          "Sharpshooter",
+          "Target"
         ]
       }
     },
@@ -641,7 +672,7 @@
         "unit:29": [
           "Compel",
           "Cunning",
-          "Entourage: Imperial Death Troopers",
+          "Entourage",
           "Exemplar",
           "➦Spotter"
         ]
@@ -703,6 +734,19 @@
         "upgrade:15010": [
           "Impact X"
         ]
+      }
+    },
+    "duck and cover": {
+      "cardType": "upgrade",
+      "frenchName": "Évitement et Couvert",
+      "frenchVisual": "cards/evasive-cover.jpg",
+      "frenchVisualSha256": "510ca01370ebf0bb4c83e4649a5497ec80b408d8f25df152d2ba03daff4cf3e5",
+      "dataSha256": "b958b5a352e2cea9ab128d8a94dce0cec807fbb503e4273e36b968696d419999",
+      "definitionsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "tta": {
+        "upgrade:33": []
       }
     },
     "dw 3 concussion grenade launcher": {
@@ -880,6 +924,19 @@
         "upgrade:8": []
       }
     },
+    "force reflexes": {
+      "cardType": "upgrade",
+      "frenchName": "Réflexes de la Force",
+      "frenchVisual": "cards/force-reflexes.jpg",
+      "frenchVisualSha256": "fedb9a0f554a3dbe7b15630b7c4630959cf068a3e66832530770f58703e5d3ce",
+      "dataSha256": "963fd9bf6b08d2fa73c7823bfed77985740c67fe5674485f0b68645d487824f9",
+      "definitionsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "tta": {
+        "upgrade:10": []
+      }
+    },
     "fragmentation grenades": {
       "cardType": "upgrade",
       "frenchName": "Grenades à Fragmentation",
@@ -891,6 +948,19 @@
       "verifiedAt": "2026-11-24T11:52:58.722Z",
       "tta": {
         "upgrade:57": []
+      }
+    },
+    "full beskar armor": {
+      "cardType": "upgrade",
+      "frenchName": "•Armure Intégrale en Beskar",
+      "frenchVisual": "cards/full-beskar-armor-fr-community.jpg",
+      "frenchVisualSha256": "708933f3aa40ca1122aeac7be3d92689fe5d6279bb6b276a31e650a68863cfcf",
+      "dataSha256": "ad049daa15498b83fe16bca847de7d9dbf42a43aebe94c72e253f71f26c610f5",
+      "definitionsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "tta": {
+        "upgrade:22662": []
       }
     },
     "galaar 90 sniper rifle armament": {
@@ -938,6 +1008,19 @@
           "Sharpshooter",
           "➦Spotter"
         ]
+      }
+    },
+    "go for broke": {
+      "cardType": "upgrade",
+      "frenchName": "Le Tout pour le Tout",
+      "frenchVisual": "cards/go-for-broke-fr-community.jpg",
+      "frenchVisualSha256": "e26abf3d1bb5695319cd5ee822651ad143c4e88c12bde76921b4c1b386997012",
+      "dataSha256": "84b9da9cb5bebd38045907a06c56d0857bb4f69b508912544e5743328231ad4a",
+      "definitionsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "tta": {
+        "upgrade:22913": []
       }
     },
     "grand admiral thrawn imperial high command": {
@@ -1050,6 +1133,7 @@
           "Marksman",
           "Nimble",
           "Pierce X",
+          "Sharpshooter",
           "➦Quick Thinking"
         ]
       }
@@ -1202,7 +1286,6 @@
       "verifiedAt": "2026-09-15T09:29:24.790Z",
       "tta": {
         "upgrade:166": [
-          "Precise",
           "Suppressive"
         ]
       }
@@ -1325,9 +1408,12 @@
           "Armor",
           "Arsenal",
           "Blast",
+          "Direct",
+          "Field Commander",
           "Fixed: Front/Sides/Rear",
           "Impact X",
-          "Weak Point [X]: Rear"
+          "Special Issue: Battle Force",
+          "Weak Point X: Front/Rear/Sides"
         ]
       }
     },
@@ -1377,11 +1463,11 @@
       "verifiedAt": "2026-09-21T23:25:39.088Z",
       "tta": {
         "unit:72": [
-          "Equip: Tristan Wren, Ursa Wren",
+          "Equip",
           "Impervious",
           "Jump",
           "Nimble",
-          "Retinue: Sabine Wren"
+          "Retinue"
         ]
       }
     },
@@ -1617,7 +1703,7 @@
       "verifiedAt": "2026-09-21T23:26:58.823Z",
       "tta": {
         "unit:4216": [
-          "Aid: Pyke Syndicate",
+          "Aid",
           "Danger Sense",
           "Independent: Token X/Action"
         ]
@@ -1823,7 +1909,7 @@
       "verifiedAt": "2026-09-30T19:32:59.333Z",
       "tta": {
         "unit:36": [
-          "Coordinate: Emplacement Trooper",
+          "Coordinate: Unit Name/Unit Type",
           "Low Profile",
           "Prepared Position"
         ]
@@ -1977,6 +2063,19 @@
           "Impact X",
           "Suppressive"
         ]
+      }
+    },
+    "stormtrooper": {
+      "cardType": "upgrade",
+      "frenchName": "Stormtrooper",
+      "frenchVisual": "cards/stormtrooper.jpg",
+      "frenchVisualSha256": "9675979f7e4711990d7b2c6a98c94da7f6ef3b10b9949ee0a75fdc7e93f53dae",
+      "dataSha256": "e32e50434ba4de8380ce0a6e10f75878aaa6a394b77261d7bc743f3641e494d7",
+      "definitionsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.362Z",
+      "tta": {
+        "upgrade:14": []
       }
     },
     "stormtrooper heavy gunner squad": {
@@ -2298,6 +2397,23 @@
         ]
       }
     },
+    "vibrosword": {
+      "cardType": "upgrade",
+      "frenchName": "Vibro-épée",
+      "frenchVisual": "cards/vibrosword-fr-community.jpg",
+      "frenchVisualSha256": "5f1bc23907e620d79750c186806ff6dfc2267a9c960eae750d2e79dc0f02f0cd",
+      "dataSha256": "5bcdc96da367d8b085c5424afc7cc3b50b0470b59c63c7c1add9475e07493a49",
+      "definitionsSha256": "41c74536bbd085e4886d6613454d65d4c78906a220422115f62af8f04de50d80",
+      "rulesVersion": "AMG 2026-06-17",
+      "verifiedAt": "2026-12-11T20:19:31.363Z",
+      "tta": {
+        "upgrade:22658": [
+          "Charge",
+          "Duelist",
+          "Pierce X"
+        ]
+      }
+    },
     "vigilance": {
       "cardType": "upgrade",
       "frenchName": "Vigilance",
@@ -2338,9 +2454,7 @@
       "definitionsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "rulesVersion": "AMG 2026-06-17",
       "verifiedAt": "2026-11-24T14:00:00.000Z",
-      "tta": {
-        "upgrade:80": []
-      }
+      "tta": {}
     },
     "x 34 landspeeder": {
       "cardType": "unit",
