@@ -111,7 +111,8 @@ const remote = resolver.status(withRemote)
 assert.ok(!remote.en && !remote.fr && !remote.ready, 'une URL externe seule ne suffit jamais à déverrouiller la certification')
 const vader = resolver.status(meta('unit', '3'))
 assert.ok(vader.translationComplete && !vader.newKeywords.length, 'Compel est reconnu par la forme générique du glossaire (« COMPEL: RANK/UNIT TYPE »)')
-assert.ok(resolver.status(meta('unit', '25')).keywords.some((keyword) => keyword.name === 'Teamwork: Han Solo' && keyword.partial), 'une précision propre à la carte reste à confirmer')
+// Donnée figée : Tabletop Admiral a remplacé le 08/12/2026 « Teamwork: Han Solo » par la forme générique « Teamwork: Unit Name ».
+assert.ok(resolver.status({ ...meta('unit', '25'), keywords: [{ name: 'Teamwork: Han Solo' }] }).keywords.some((keyword) => keyword.name === 'Teamwork: Han Solo' && keyword.partial), 'une précision propre à la carte reste à confirmer')
 // Listes réelles : précision d'emplacement « (Armament) » → deux cartes possibles ; seule une décision certifiée du dépôt tranche.
 const galaar = resolver.findMeta('GALAAR-90 Sniper Rifle (Armament)', 'upgrade')
 assert.ok(galaar.meta?.sourceId === '22654' && galaar.certainty === 'decision' && galaar.options.length === 2, 'GALAAR-90 (Armament) : n° 22654 par décision certifiée, parmi deux cartes')
