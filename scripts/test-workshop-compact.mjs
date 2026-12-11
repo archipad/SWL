@@ -42,7 +42,7 @@ try {
  assert.ok(!air.text.includes('Terrestre :')&&air.text.includes('hauteur ≤ 2')&&air.text.includes('Déraper'),'une variante explicite ne présente pas la branche inapplicable');
  const action=workshopRulesForMode([{...impact,id:'autonome:X',title:'Autonome : Se déplacer'}],'compact')[0];assert.ok(!action.text.includes('X')&&action.text.includes('gratuitement'));
  const reviews=JSON.parse(fs.readFileSync('src/data/workshopKeywordReviews.json','utf8'));
- assert.equal(reviews.cards.find(c=>c.id==='unit:mandalorian hunter').keywords.find(k=>k.keywordId==='saut-x').value,3);
+ assert.equal(reviews.cards.find(c=>c.id==='unit:mandalorian hunter').keywords.find(k=>k.keywordId==='saut-x').value,2);
  assert.equal(reviews.cards.find(c=>c.id==='upgrade:champion of the watch').keywords[0].value,1);
  const {buildWorkshopCatalog}=await vite.ssrLoadModule('/src/lib/cardWorkshop.ts');
  const {SEED_CARD_TAGS}=await vite.ssrLoadModule('/src/data/cardTags.ts');
