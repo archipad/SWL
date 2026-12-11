@@ -7377,27 +7377,6 @@
       "note": "Mots-clés, valeurs et références contrôlés visuellement sur le recto ; définitions comparées au règlement officiel AMG."
     },
     {
-      "id": "upgrade:jetpack rockets",
-      "front": {
-        "file": "cards/jetpack-rockets.jpg",
-        "sha256": "fe96e7d01663f77d57c8e300189375958b4fdedabf9cbcdd3d267926c3bd83ad",
-        "bytes": 322504
-      },
-      "keywords": [
-        {
-          "keywordId": "deflagration"
-        },
-        {
-          "keywordId": "impact-x",
-          "value": 1
-        }
-      ],
-      "status": "keywords-reviewed",
-      "note": "Mots-clés, valeurs et références contrôlés visuellement sur le recto ; définitions comparées au règlement officiel AMG.",
-      "officialCardStatus": "removed",
-      "officialNote": "Carte retirée du jeu par les errata AMG du 17/06/2026, p. 7 : conservation pour usage historique, à exclure d’une armée conforme aux règles actuelles."
-    },
-    {
       "id": "upgrade:gar saxon back mounted rockets",
       "front": {
         "file": "cards/gar-saxon-back-mounted-rockets.jpg",
