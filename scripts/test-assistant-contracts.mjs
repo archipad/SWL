@@ -414,6 +414,7 @@ assert.equal(cardKeyAliases['into the fray'], 'in the fray', 'Into the Fray doit
 assert.equal(cardKeyAliases['at rt laser cannon'], 'tl tt laser cannon', 'AT-RT Laser Cannon doit retrouver le Canon Laser de TL-TT')
 assert.equal(cardKeyAliases['at rt rotary blaster'], 'tl tt rotary blaster', 'AT-RT Rotary Blaster doit retrouver le Blaster Rotatif de TL-TT')
 assert.equal(cardKeyAliases['up close and personal'], 'point blank', 'Up Close and Personal doit retrouver À Bout Portant')
+assert.equal(cardKeyAliases['jetpack rockets'], 'tools of the trade jetpack rockets', 'Jetpack Rockets doit retrouver la version errata (4 dés noirs, Soldat Mandalorien)')
 assert.deepEqual(reference.aliases, cardKeyAliases, 'Le référentiel généré doit refléter exactement src/data/cardKeyAliases.json')
 for (const card of ['force reflexes', 'improvised orders', 'prepared materiel', 'fragmentation grenades', 'situational awareness', 'impact grenades', 'hq uplink', 'duck and cover']) {
   assert.ok(reference.images[card], `${card}: visuel générique non raccordé`)

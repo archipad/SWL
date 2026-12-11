@@ -1,8 +1,8 @@
 # Audit visuel et structurel de toutes les cartes du moteur
 
-- Cartes canoniques du moteur contrôlées : **438**
-- Profils de moteur présents : **438/438**
-- Visuels de cartes présents : **438/438**
+- Cartes canoniques du moteur contrôlées : **437**
+- Profils de moteur présents : **437/437**
+- Visuels de cartes présents : **437/437**
 - Unités certifiées contrôlées : **111**
 - Portraits associés : **111/111**
 - Fichiers de portrait présents : **111/111**
